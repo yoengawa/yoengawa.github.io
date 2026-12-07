@@ -9,34 +9,34 @@
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* 配色：ベース70%＝白 / メイン25%＝紺（見出し・帯・アイコン） / アクセント5%＝山吹（予約ボタンだけ。紺の反対側の色相） */
-:root{--ink:#1C2733;--sub:#4E5B68;--bg:#FFFFFF;--paper:#F3F7FA;--line:#DCE4EB;--main:#1E4E79;--acc:#F2A93B;--acc-d:#E0921C;--navy:#173E61}
+:root{--ink:#1C2733;--sub:#3A4652;--bg:#FFFFFF;--paper:#F3F7FA;--line:#DCE4EB;--main:#1E4E79;--acc:#F2A93B;--acc-d:#E0921C;--navy:#173E61}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'BIZ UDPGothic',sans-serif;font-size:16px;line-height:1.9}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'BIZ UDPGothic',sans-serif;font-size:18px;line-height:1.9}
 a{color:var(--navy)}
 .w{max-width:1040px;margin:0 auto;padding:0 20px}
 .photo{background:#D9E2EA center/cover no-repeat}
 
 header{background:var(--paper);border-bottom:1px solid var(--line)}
 header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:12px;padding-bottom:12px}
-.logo{font-weight:700;font-size:20px;text-decoration:none;color:var(--main)}
-.logo small{display:block;font-size:12px;font-weight:400;color:var(--sub);line-height:1.4}
-.hcta{display:flex;align-items:center;gap:16px;font-size:14px}
-.tel{font-weight:700;font-size:20px;text-decoration:none;color:var(--ink)}
-.btn{display:inline-block;background:var(--acc);color:var(--ink);text-decoration:none;font-weight:700;padding:14px 24px;border-radius:6px}
+.logo{font-weight:700;font-size:22px;text-decoration:none;color:var(--main)}
+.logo small{display:block;font-size:14px;font-weight:400;color:var(--sub);line-height:1.4}
+.hcta{display:flex;align-items:center;gap:16px;font-size:16px}
+.tel{font-weight:700;font-size:22px;text-decoration:none;color:var(--ink)}
+.btn{display:inline-block;font-size:19px;background:var(--acc);color:var(--ink);text-decoration:none;font-weight:700;padding:14px 24px;border-radius:6px}
 .btn:hover{background:var(--acc-d);color:var(--ink)}
 
 .hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
-.hero h1{margin:0 0 20px;font-size:clamp(26px,3.6vw,38px);line-height:1.5}
+.hero h1{margin:0 0 20px;font-size:clamp(28px,4vw,42px);line-height:1.5}
 .hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,#D6E8F5 62%)}
 .hero p{margin:0 0 28px;color:var(--sub)}
 .hero .photo{aspect-ratio:4/3;border-radius:8px;background-image:url(images/seitai-hero.jpg)}
-.facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 28px;padding:0;list-style:none;font-size:14px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 28px;padding:0;list-style:none;font-size:17px}
 .facts li::before{content:"・"}
 @media(max-width:760px){.hero .w{grid-template-columns:1fr}.hcta .tel{display:none}}
 
 section{padding:72px 0}
-h2{color:var(--main);margin:0 0 32px;font-size:clamp(22px,2.6vw,28px);line-height:1.5}
+h2{color:var(--main);margin:0 0 32px;font-size:clamp(25px,3vw,32px);line-height:1.5}
 .alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 
 .check{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;margin:0;padding:0;list-style:none}
@@ -46,16 +46,16 @@ h2{color:var(--main);margin:0 0 32px;font-size:clamp(22px,2.6vw,28px);line-heigh
 .after{margin:32px 0 0;color:var(--sub)}
 
 .steps{margin:0;padding:0;list-style:none;counter-reset:s}
-.steps li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
-.steps li::before{counter-increment:s;content:"STEP " counter(s);font-size:13px;font-weight:700;color:var(--main);padding-top:3px}
-.steps h3{margin:0 0 4px;font-size:18px}
+.steps li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:"STEP " counter(s);font-size:15px;font-weight:700;color:var(--main);padding-top:3px}
+.steps h3{margin:0 0 4px;font-size:20px}
 .steps p{margin:0;color:var(--sub)}
 
 table{width:100%;border-collapse:collapse;background:#fff}
 th,td{padding:16px;border:1px solid var(--line);text-align:left}
 th{background:#E8EFF5;font-weight:700;width:40%}
-td.price{font-weight:700;font-size:18px}
-.note{font-size:14px;color:var(--sub);margin-top:12px}
+td.price{font-weight:700;font-size:22px}
+.note{font-size:16px;color:var(--sub);margin-top:12px}
 
 .owner{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:40px;align-items:start}
 .owner .photo{aspect-ratio:1/1;border-radius:8px;background-image:url(images/seitai-owner.jpg)}
@@ -71,18 +71,18 @@ details p{margin:0;padding:0 20px 16px;color:var(--sub)}
 .access{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
 .access dl{margin:0;display:grid;grid-template-columns:6em 1fr;gap:12px}
 .access dt{font-weight:700}.access dd{margin:0}
-.map{min-height:260px;border-radius:8px;background:#E3EAF0;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:14px}
+.map{min-height:260px;border-radius:8px;background:#E3EAF0;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:16px}
 @media(max-width:760px){.access{grid-template-columns:1fr}}
 
 .final{background:var(--navy);color:#fff;text-align:center}
 .final h2{color:#fff;margin-bottom:16px}
 .final p{margin:0 0 28px;color:#D5DCE6}
-.final .tel{color:#fff;display:block;font-size:28px;margin-bottom:16px}
+.final .tel{color:#fff;display:block;font-size:34px;margin-bottom:16px}
 
-footer{padding:32px 0 96px;font-size:13px;color:var(--sub)}
+footer{padding:32px 0 110px;font-size:15px;color:var(--sub)}
 .bar{display:none}
 @media(max-width:760px){.bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0 0;z-index:30;box-shadow:0 -2px 12px rgba(0,0,0,.08)}
-.bar a{padding:16px;text-align:center;font-weight:700;text-decoration:none}
+.bar a{padding:20px 12px;font-size:19px;text-align:center;font-weight:700;text-decoration:none}
 .bar .b1{background:var(--main);color:#fff}.bar .b2{background:var(--acc);color:var(--ink)}}
 </style>
 </head>
