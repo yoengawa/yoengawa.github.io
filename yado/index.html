@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>湯宿しじま｜別府・鉄輪の六室の宿（制作サンプル）</title>
+<meta name="description" content="別府・鉄輪の湯けむりの路地にある、六室だけの小さな湯宿のWebサイト制作サンプルです（架空の宿）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;600&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--sumi:#1B1916;--kaki:#9A5B3A;--kami:#EEE9DF;--hai:#A9A196;--line:#3A3631}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sumi);color:var(--kami);font-family:'Noto Sans JP',sans-serif;font-size:15px;line-height:2;letter-spacing:.04em}
+.serif{font-family:'Shippori Mincho B1',serif}
+a{color:var(--kami)}
+img{display:block;max-width:100%}
+.photo{background-color:#2A2622;background-size:cover;background-position:center}
+
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(20px,4vw,48px);mix-blend-mode:difference}
+.top .name{font-size:18px;text-decoration:none;letter-spacing:.3em}
+.top nav{display:flex;gap:28px;font-size:13px}
+.top nav a{text-decoration:none;padding:10px 0}
+@media(max-width:640px){.top nav{display:none}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:560px;background-image:url(images/hero.jpg)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(27,25,22,.85),rgba(27,25,22,.1) 60%)}
+.hero h1{position:absolute;z-index:2;right:clamp(24px,8vw,120px);top:18%;margin:0;writing-mode:vertical-rl;font-weight:400;font-size:clamp(28px,4.2vw,48px);line-height:1.9;letter-spacing:.25em}
+.hero .place{position:absolute;z-index:2;left:clamp(20px,4vw,48px);bottom:40px;margin:0;font-size:13px;color:var(--hai);line-height:1.8}
+
+/* sections */
+section{padding:clamp(80px,12vw,160px) clamp(20px,4vw,48px)}
+.label{font-size:12px;letter-spacing:.4em;color:var(--kaki);margin:0 0 24px}
+h2{margin:0 0 40px;font-weight:400;font-size:clamp(24px,3vw,32px);line-height:1.7}
+
+.letter{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:end}
+.letter .photo{aspect-ratio:3/4;background-image:url(images/owner.jpg)}
+.letter p{margin:0 0 1.6em;max-width:30em}
+.sign{text-align:right;color:var(--hai);font-size:14px}
+@media(max-width:760px){.letter{grid-template-columns:1fr}}
+
+.rooms{max-width:1080px;margin:0 auto}
+.room{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,56px);padding:48px 0;border-top:1px solid var(--line);align-items:start}
+.room:nth-child(even){grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+.room:nth-child(even) .photo{order:2}
+.room .photo{aspect-ratio:16/10}
+.room h3{margin:0 0 8px;font-weight:400;font-size:22px}
+.room .meta{color:var(--hai);font-size:13px;margin:0 0 16px}
+.room p{margin:0}
+@media(max-width:760px){.room,.room:nth-child(even){grid-template-columns:1fr}.room:nth-child(even) .photo{order:0}}
+
+.bath{position:relative;min-height:80svh;display:flex;align-items:flex-end;background-image:url(images/bath.jpg)}
+.bath::before{content:"";position:absolute;inset:0;background:rgba(27,25,22,.55)}
+.bath .inner{position:relative;max-width:520px}
+
+.food{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.food .photo{aspect-ratio:1/1}
+.food .intro{grid-column:1/-1;max-width:34em;margin-bottom:32px}
+.food figure{margin:0}
+.food figcaption{font-size:13px;color:var(--hai);padding-top:8px}
+@media(max-width:640px){.food{grid-template-columns:1fr 1fr}}
+
+.stay{background:var(--kami);color:var(--sumi)}
+.stay .wrap{max-width:880px;margin:0 auto}
+.stay .label{color:var(--kaki)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:16px 8px;border-bottom:1px solid #CFC7B8;vertical-align:top}
+th{font-weight:500;width:9em;white-space:nowrap}
+.small{font-size:13px;color:#6B645B;margin-top:16px}
+.reserve{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.reserve a{display:inline-block;padding:16px 36px;text-decoration:none;font-size:15px;letter-spacing:.15em}
+.reserve .main{background:var(--sumi);color:var(--kami)}
+.reserve .sub{border:1px solid var(--sumi);color:var(--sumi)}
+
+footer{padding:48px clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:12px;color:var(--hai);border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<header class="top">
+<a href="#" class="name serif">湯宿しじま</a>
+<nav aria-label="メニュー">
+<a href="#rooms">客室</a>
+<a href="#bath">湯</a>
+<a href="#food">食事</a>
+<a href="#stay">ご予約</a>
+</nav>
+</header>
+
+<div class="hero photo" role="img" aria-label="湯けむりの立つ鉄輪の路地">
+<h1 class="serif">湯けむりの、<br>すぐとなりで眠る。</h1>
+<p class="place">大分県別府市 鉄輪<br>六室の湯宿</p>
+</div>
+
+<section>
+<div class="letter">
+<div class="photo" role="img" aria-label="宿主の写真"></div>
+<div>
+<p class="label">宿主より</p>
+<h2 class="serif">朝の湯けむりを、<br>見てほしくて。</h2>
+<p>祖母が営んでいた貸間の宿を、六室だけの小さな宿に建て直しました。鉄輪の朝は、路地のあちこちから湯けむりが上がります。その景色を、窓を開けた最初の一息で見てほしい。部屋の向きは、それだけで決めました。</p>
+<p>大きな宿のような行き届いたもてなしはできませんが、湯と、地獄蒸しの朝ごはんと、静けさは自信を持ってお出しします。</p>
+<p class="sign">宿主　[お名前]</p>
+</div>
+</div>
+</section>
+
+<section id="rooms">
+<div class="rooms">
+<p class="label">客室</p>
+<h2 class="serif">六室、それぞれに窓の景色がちがいます。</h2>
+<div class="room">
+<div class="photo" role="img" aria-label="客室「朝霧」" style="background-image:url(images/room1.jpg)"></div>
+<div>
+<h3 class="serif">朝霧</h3>
+<p class="meta">和室10畳・2〜3名・湯けむりの見える窓</p>
+<p>いちばん高い場所にある部屋。朝は路地の湯けむりを見下ろせます。</p>
+</div>
+</div>
+<div class="room">
+<div class="photo" role="img" aria-label="客室「縁側」" style="background-image:url(images/room2.jpg)"></div>
+<div>
+<h3 class="serif">縁側</h3>
+<p class="meta">和室8畳＋縁側・2名</p>
+<p>小さな坪庭に面した縁側つき。湯上がりに涼むための部屋です。</p>
+</div>
+</div>
+<div class="room">
+<div class="photo" role="img" aria-label="客室「離れ」" style="background-image:url(images/room3.jpg)"></div>
+<div>
+<h3 class="serif">離れ</h3>
+<p class="meta">和洋室・2〜4名・半露天風呂つき</p>
+<p>母屋から石畳を渡った一棟。家族や長めの滞在に。</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="bath" class="bath photo">
+<div class="inner">
+<p class="label">湯</p>
+<h2 class="serif">源泉かけ流しの、<br>小さな貸切湯がふたつ。</h2>
+<p>空いていれば、鍵をかけていつでもどうぞ。予約はいりません。湯は自家源泉から引いています。</p>
+</div>
+</section>
+
+<section id="food">
+<div class="food">
+<div class="intro">
+<p class="label">食事</p>
+<h2 class="serif">朝は、地獄釜で蒸したものを。</h2>
+<p>温泉の蒸気で野菜と卵を蒸す、鉄輪の「地獄蒸し」。夕食は近くの食堂をご案内し、朝食だけを宿でお出ししています。</p>
+</div>
+<figure><div class="photo" role="img" aria-label="地獄蒸しの野菜" style="aspect-ratio:1/1;background-image:url(images/food1.jpg)"></div><figcaption>地獄蒸しの野菜</figcaption></figure>
+<figure><div class="photo" role="img" aria-label="温泉たまご" style="aspect-ratio:1/1;background-image:url(images/food2.jpg)"></div><figcaption>温泉たまご</figcaption></figure>
+<figure><div class="photo" role="img" aria-label="かぼすの朝の膳" style="aspect-ratio:1/1;background-image:url(images/food3.jpg)"></div><figcaption>かぼすを添えた朝の膳</figcaption></figure>
+</div>
+</section>
+
+<section id="stay" class="stay">
+<div class="wrap">
+<p class="label">ご宿泊・ご予約</p>
+<h2 class="serif">ご案内</h2>
+<table>
+<tr><th>料金</th><td>1泊朝食つき　お一人さま [料金]〜<br>（客室・人数・時期により変わります）</td></tr>
+<tr><th>チェックイン</th><td>15:00〜20:00</td></tr>
+<tr><th>チェックアウト</th><td>〜10:00</td></tr>
+<tr><th>客室</th><td>6室（和室4・和洋室1・離れ1）</td></tr>
+<tr><th>住所</th><td>大分県別府市鉄輪 [番地]</td></tr>
+<tr><th>アクセス</th><td>JR別府駅からバスで約20分、「鉄輪」下車、徒歩5分<br>駐車場 4台（無料）</td></tr>
+</table>
+<p class="small">湯けむりの上がる路地のため、館内は全室禁煙です。小さなお子さま連れのお客さまは離れをおすすめしています。</p>
+<div class="reserve">
+<a href="#" class="main">空室を確認して予約する</a>
+<a href="tel:0000000000" class="sub">電話で予約する</a>
+</div>
+</div>
+</section>
+
+<footer>
+<span class="serif">湯宿しじま</span>
+<span>※このサイトは制作サンプルです。実在の宿ではありません。</span>
+</footer>
+
+</body>
+</html>

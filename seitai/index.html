@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ふじた整体院｜大分駅南・予約制の整体（制作サンプル）</title>
+<meta name="description" content="大分駅南の予約制整体院のWebサイト制作サンプルです（架空の整体院）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1E2430;--sub:#545B68;--bg:#FBFAF7;--paper:#FFFFFF;--line:#E3DFD6;--acc:#D2551E;--acc-d:#A8411A;--navy:#243B55}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'BIZ UDPGothic',sans-serif;font-size:16px;line-height:1.9}
+a{color:var(--navy)}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.photo{background:#DAD5CB center/cover no-repeat}
+
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:12px;padding-bottom:12px}
+.logo{font-weight:700;font-size:20px;text-decoration:none;color:var(--ink)}
+.logo small{display:block;font-size:12px;font-weight:400;color:var(--sub);line-height:1.4}
+.hcta{display:flex;align-items:center;gap:16px;font-size:14px}
+.tel{font-weight:700;font-size:20px;text-decoration:none;color:var(--ink)}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:6px}
+.btn:hover{background:var(--acc-d);color:#fff}
+
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
+.hero h1{margin:0 0 20px;font-size:clamp(26px,3.6vw,38px);line-height:1.5}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,#F6D9C8 62%)}
+.hero p{margin:0 0 28px;color:var(--sub)}
+.hero .photo{aspect-ratio:4/3;border-radius:8px;background-image:url(images/seitai-hero.jpg)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 28px;padding:0;list-style:none;font-size:14px}
+.facts li::before{content:"・"}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}.hcta .tel{display:none}}
+
+section{padding:72px 0}
+h2{margin:0 0 32px;font-size:clamp(22px,2.6vw,28px);line-height:1.5}
+.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.check{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;margin:0;padding:0;list-style:none}
+.check li{padding:12px 0 12px 32px;border-bottom:1px solid var(--line);position:relative}
+.check li svg{position:absolute;left:0;top:17px}
+@media(max-width:640px){.check{grid-template-columns:1fr}}
+.after{margin:32px 0 0;color:var(--sub)}
+
+.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:"STEP " counter(s);font-size:13px;font-weight:700;color:var(--acc);padding-top:3px}
+.steps h3{margin:0 0 4px;font-size:18px}
+.steps p{margin:0;color:var(--sub)}
+
+table{width:100%;border-collapse:collapse;background:var(--paper)}
+th,td{padding:16px;border:1px solid var(--line);text-align:left}
+th{background:#F3F0EA;font-weight:700;width:40%}
+td.price{font-weight:700;font-size:18px}
+.note{font-size:14px;color:var(--sub);margin-top:12px}
+
+.owner{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:40px;align-items:start}
+.owner .photo{aspect-ratio:1/1;border-radius:8px;background-image:url(images/seitai-owner.jpg)}
+.owner p{margin:0 0 1em}
+.owner .name{font-weight:700}
+@media(max-width:640px){.owner{grid-template-columns:1fr}}
+
+details{background:var(--paper);border:1px solid var(--line);border-radius:6px;margin-bottom:12px}
+summary{cursor:pointer;padding:16px 20px;font-weight:700;list-style:none}
+summary::before{content:"Q. ";color:var(--acc)}
+details p{margin:0;padding:0 20px 16px;color:var(--sub)}
+
+.access{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.access dl{margin:0;display:grid;grid-template-columns:6em 1fr;gap:12px}
+.access dt{font-weight:700}.access dd{margin:0}
+.map{min-height:260px;border-radius:8px;background:#E6E2D9;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:14px}
+@media(max-width:760px){.access{grid-template-columns:1fr}}
+
+.final{background:var(--navy);color:#fff;text-align:center}
+.final h2{margin-bottom:16px}
+.final p{margin:0 0 28px;color:#D5DCE6}
+.final .tel{color:#fff;display:block;font-size:28px;margin-bottom:16px}
+
+footer{padding:32px 0 96px;font-size:13px;color:var(--sub)}
+.bar{display:none}
+@media(max-width:760px){.bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0 0;z-index:30;box-shadow:0 -2px 12px rgba(0,0,0,.08)}
+.bar a{padding:16px;text-align:center;font-weight:700;text-decoration:none}
+.bar .b1{background:var(--paper);color:var(--ink)}.bar .b2{background:var(--acc);color:#fff}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="w">
+<a href="#" class="logo">ふじた整体院<small>大分駅南・完全予約制</small></a>
+<div class="hcta">
+<a class="tel" href="tel:0000000000">097-000-0000</a>
+<a class="btn" href="#reserve">ネットで予約</a>
+</div>
+</div>
+</header>
+
+<div class="hero">
+<div class="w">
+<div>
+<h1>朝、靴下をはくのが<br><em>つらくなってきた方へ。</em></h1>
+<p>デスクワーク、立ち仕事、子育て。毎日の姿勢のくせを一緒に見つけて、からだのバランスを整えていきます。</p>
+<ul class="facts">
+<li>大分駅 上野の森口から徒歩6分</li>
+<li>駐車場2台</li>
+<li>土曜も営業</li>
+</ul>
+<a class="btn" href="#reserve">空いている日時を見る</a>
+</div>
+<div class="photo" role="img" aria-label="院内の写真"></div>
+</div>
+</div>
+
+<section class="alt">
+<div class="w">
+<h2>こんなことで来られる方が多いです</h2>
+<ul class="check">
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>夕方になると肩から首がかたまる</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>長く座ると腰が重だるい</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>マッサージに行っても数日で戻る</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>産後、姿勢が変わった気がする</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>部活やランニングのあとに張りが残る</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>どこに相談すればいいか分からない</li>
+</ul>
+<p class="after">しびれや強い痛みがある場合は、まず医療機関の受診をおすすめしています。お電話でご相談ください。</p>
+</div>
+</section>
+
+<section>
+<div class="w">
+<h2>はじめての方の流れ</h2>
+<ol class="steps">
+<li><div><h3>お話をうかがう（約10分）</h3><p>気になるところ、お仕事や生活のことを聞かせてください。</p></div></li>
+<li><div><h3>姿勢と動きを見る（約10分）</h3><p>立ち方、前屈、首の回り方などを一緒に確認します。</p></div></li>
+<li><div><h3>施術（約30分）</h3><p>ボキボキ鳴らすような強い施術はしません。服のままで大丈夫です。</p></div></li>
+<li><div><h3>おうちでできること（約10分）</h3><p>毎日1〜2分でできるストレッチをお伝えします。</p></div></li>
+</ol>
+</div>
+</section>
+
+<section class="alt" id="price">
+<div class="w">
+<h2>料金</h2>
+<table>
+<tr><th>初回（カウンセリング込み・約60分）</th><td class="price">[料金]</td></tr>
+<tr><th>2回目以降（約40分）</th><td class="price">[料金]</td></tr>
+<tr><th>学生（高校生・大学生）</th><td class="price">[料金]</td></tr>
+</table>
+<p class="note">回数券や月額プランの無理なおすすめはしていません。お支払いは現金・各種QR決済に対応しています。</p>
+</div>
+</section>
+
+<section>
+<div class="w">
+<h2>院長のこと</h2>
+<div class="owner">
+<div class="photo" role="img" aria-label="院長の写真"></div>
+<div>
+<p>はじめまして。院長の藤田です。[経歴・資格をここに書きます]</p>
+<p>大分で生まれ育ち、この街で働く人のからだを見てきました。「痛くなってから」ではなく、「なんとなく重い」の段階で気軽に来られる場所にしたいと思っています。</p>
+<p class="name">院長　藤田 [下のお名前]</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w">
+<h2>よくあるご質問</h2>
+<details><summary>服装はどうすればいいですか？</summary><p>動きやすい服がおすすめですが、お着替えもご用意しています。</p></details>
+<details><summary>健康保険は使えますか？</summary><p>整体は保険の対象外のため、全額自己負担となります。</p></details>
+<details><summary>どのくらいの間隔で通えばいいですか？</summary><p>からだの状態によって違います。初回にご説明しますが、決めるのはご本人です。</p></details>
+<details><summary>子ども連れでも大丈夫ですか？</summary><p>はい。ベビーカーのまま入れるスペースがあります。</p></details>
+</div>
+</section>
+
+<section>
+<div class="w">
+<h2>アクセス・受付時間</h2>
+<div class="access">
+<dl>
+<dt>住所</dt><dd>大分県大分市 [住所]</dd>
+<dt>電車</dt><dd>JR大分駅 上野の森口から徒歩6分</dd>
+<dt>駐車場</dt><dd>院の前に2台</dd>
+<dt>受付</dt><dd>平日 10:00〜20:00<br>土曜 9:00〜17:00</dd>
+<dt>休み</dt><dd>日曜・祝日</dd>
+</dl>
+<div class="map" role="img" aria-label="地図（差し替え用）">Googleマップが入ります</div>
+</div>
+</div>
+</section>
+
+<section class="final" id="reserve">
+<div class="w">
+<h2>ご予約・ご相談</h2>
+<p>施術中は電話に出られないことがあります。折り返しご連絡します。</p>
+<a class="tel" href="tel:0000000000">097-000-0000</a>
+<a class="btn" href="#">ネット予約（24時間受付）</a>
+</div>
+</section>
+
+<footer>
+<div class="w">© ふじた整体院　※このサイトは制作サンプルです。実在の整体院ではありません。</div>
+</footer>
+
+<nav class="bar" aria-label="予約">
+<a class="b1" href="tel:0000000000">電話する</a>
+<a class="b2" href="#reserve">ネットで予約</a>
+</nav>
+
+</body>
+</html>
