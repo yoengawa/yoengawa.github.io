@@ -8,73 +8,76 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;600&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--sumi:#1B1916;--kaki:#9A5B3A;--kami:#EEE9DF;--hai:#A9A196;--line:#3A3631}
+/* 配色：ベース70%＝白 / メイン25%＝墨 / アクセント5%＝柿渋（予約ボタンと小見出しだけ） */
+:root{--base:#FFFFFF;--base2:#F2F1EE;--sumi:#22201D;--kaki:#A0522D;--kaki-d:#86431F;--sub:#5E5850;--line:#DEDAD3}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--sumi);color:var(--kami);font-family:'Noto Sans JP',sans-serif;font-size:15px;line-height:2;letter-spacing:.04em}
+body{margin:0;background:var(--base);color:var(--sumi);font-family:'Noto Sans JP',sans-serif;font-size:15px;line-height:2;letter-spacing:.04em}
 .serif{font-family:'Shippori Mincho B1',serif}
-a{color:var(--kami)}
-img{display:block;max-width:100%}
-.photo{background-color:#2A2622;background-size:cover;background-position:center}
+a{color:var(--sumi)}
+.photo{background-color:#CFCAC2;background-size:cover;background-position:center}
+.cta{display:inline-block;background:var(--kaki);color:#fff;text-decoration:none;padding:16px 36px;letter-spacing:.15em;font-size:15px}
+.cta:hover{background:var(--kaki-d);color:#fff}
 
-/* header */
-.top{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(20px,4vw,48px);mix-blend-mode:difference}
+/* ヘッダー（ヒーローの上に重ねる） */
+.top{position:absolute;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px clamp(20px,4vw,48px);color:#fff}
+.top a{color:#fff}
 .top .name{font-size:18px;text-decoration:none;letter-spacing:.3em}
-.top nav{display:flex;gap:28px;font-size:13px}
+.top nav{display:flex;align-items:center;gap:28px;font-size:13px}
 .top nav a{text-decoration:none;padding:10px 0}
-@media(max-width:640px){.top nav{display:none}}
+.top nav .cta{padding:10px 20px;font-size:13px}
+@media(max-width:640px){.top nav a:not(.cta){display:none}}
 
-/* hero */
-.hero{position:relative;height:100svh;min-height:560px;background-image:url(images/hero.jpg)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(27,25,22,.85),rgba(27,25,22,.1) 60%)}
-.hero h1{position:absolute;z-index:2;right:clamp(24px,8vw,120px);top:18%;margin:0;writing-mode:vertical-rl;font-weight:400;font-size:clamp(28px,4.2vw,48px);line-height:1.9;letter-spacing:.25em}
-.hero .place{position:absolute;z-index:2;left:clamp(20px,4vw,48px);bottom:40px;margin:0;font-size:13px;color:var(--hai);line-height:1.8}
+/* ファーストビュー */
+.hero{position:relative;height:100svh;min-height:600px;background-color:var(--sumi);background-image:url(images/hero.jpg);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(34,32,29,.9),rgba(34,32,29,.15) 65%)}
+.hero h1{position:absolute;z-index:2;right:clamp(24px,8vw,120px);top:16%;margin:0;writing-mode:vertical-rl;font-weight:400;font-size:clamp(28px,4.2vw,48px);line-height:1.9;letter-spacing:.25em}
+.hero .foot{position:absolute;z-index:2;left:clamp(20px,4vw,48px);right:clamp(20px,4vw,48px);bottom:40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px}
+.hero .facts{margin:0;font-size:13px;line-height:1.9;color:#E6E1D8}
 
-/* sections */
-section{padding:clamp(80px,12vw,160px) clamp(20px,4vw,48px)}
+section{padding:clamp(80px,12vw,150px) clamp(20px,4vw,48px)}
 .label{font-size:12px;letter-spacing:.4em;color:var(--kaki);margin:0 0 24px}
 h2{margin:0 0 40px;font-weight:400;font-size:clamp(24px,3vw,32px);line-height:1.7}
 
 .letter{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:end}
 .letter .photo{aspect-ratio:3/4;background-image:url(images/owner.jpg)}
 .letter p{margin:0 0 1.6em;max-width:30em}
-.sign{text-align:right;color:var(--hai);font-size:14px}
+.sign{text-align:right;color:var(--sub);font-size:14px}
 @media(max-width:760px){.letter{grid-template-columns:1fr}}
 
+#rooms{background:var(--base2)}
 .rooms{max-width:1080px;margin:0 auto}
 .room{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,56px);padding:48px 0;border-top:1px solid var(--line);align-items:start}
 .room:nth-child(even){grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
 .room:nth-child(even) .photo{order:2}
 .room .photo{aspect-ratio:16/10}
 .room h3{margin:0 0 8px;font-weight:400;font-size:22px}
-.room .meta{color:var(--hai);font-size:13px;margin:0 0 16px}
+.room .meta{color:var(--sub);font-size:13px;margin:0 0 16px}
 .room p{margin:0}
 @media(max-width:760px){.room,.room:nth-child(even){grid-template-columns:1fr}.room:nth-child(even) .photo{order:0}}
 
-.bath{position:relative;min-height:80svh;display:flex;align-items:flex-end;background-image:url(images/bath.jpg)}
-.bath::before{content:"";position:absolute;inset:0;background:rgba(27,25,22,.55)}
+.bath{position:relative;min-height:80svh;display:flex;align-items:flex-end;background-color:var(--sumi);background-image:url(images/bath.jpg);color:#fff}
+.bath::before{content:"";position:absolute;inset:0;background:rgba(34,32,29,.55)}
 .bath .inner{position:relative;max-width:520px}
+.bath .label{color:#E2B596}
 
 .food{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.food .photo{aspect-ratio:1/1}
 .food .intro{grid-column:1/-1;max-width:34em;margin-bottom:32px}
 .food figure{margin:0}
-.food figcaption{font-size:13px;color:var(--hai);padding-top:8px}
+.food figcaption{font-size:13px;color:var(--sub);padding-top:8px}
 @media(max-width:640px){.food{grid-template-columns:1fr 1fr}}
 
-.stay{background:var(--kami);color:var(--sumi)}
+.stay{background:var(--sumi);color:#fff}
 .stay .wrap{max-width:880px;margin:0 auto}
-.stay .label{color:var(--kaki)}
+.stay .label{color:#E2B596}
 table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:left;padding:16px 8px;border-bottom:1px solid #CFC7B8;vertical-align:top}
+th,td{text-align:left;padding:16px 8px;border-bottom:1px solid #45413B;vertical-align:top}
 th{font-weight:500;width:9em;white-space:nowrap}
-.small{font-size:13px;color:#6B645B;margin-top:16px}
+.small{font-size:13px;color:#BDB6AB;margin-top:16px}
 .reserve{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
-.reserve a{display:inline-block;padding:16px 36px;text-decoration:none;font-size:15px;letter-spacing:.15em}
-.reserve .main{background:var(--sumi);color:var(--kami)}
-.reserve .sub{border:1px solid var(--sumi);color:var(--sumi)}
+.reserve .sub{display:inline-block;border:1px solid #fff;color:#fff;text-decoration:none;padding:15px 35px;letter-spacing:.15em}
 
-footer{padding:48px clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:12px;color:var(--hai);border-top:1px solid var(--line)}
+footer{background:var(--sumi);padding:40px clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:12px;color:#A39C91;border-top:1px solid #45413B}
 </style>
 </head>
 <body>
@@ -85,13 +88,16 @@ footer{padding:48px clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;justify-con
 <a href="#rooms">客室</a>
 <a href="#bath">湯</a>
 <a href="#food">食事</a>
-<a href="#stay">ご予約</a>
+<a href="#stay" class="cta">空室を見る</a>
 </nav>
 </header>
 
 <div class="hero photo" role="img" aria-label="湯けむりが上がる鉄輪の路地">
 <h1 class="serif">鉄輪の湯けむりを、<br>部屋の窓から。</h1>
-<p class="place">大分県別府市 鉄輪<br>六室の湯宿</p>
+<div class="foot">
+<p class="facts">大分県別府市 鉄輪<br>全6室 ・ 源泉かけ流しの貸切風呂2つ ・ 朝食は地獄蒸し</p>
+<a href="#stay" class="cta">空室を確認して予約する</a>
+</div>
 </div>
 
 <section>
@@ -173,7 +179,7 @@ footer{padding:48px clamp(20px,4vw,48px);display:flex;flex-wrap:wrap;justify-con
 </table>
 <p class="small">館内は全室禁煙です。小さなお子さま連れの方には、ほかの部屋に声が響きにくい離れをおすすめしています。</p>
 <div class="reserve">
-<a href="#" class="main">空室を確認して予約する</a>
+<a href="#" class="cta">空室を確認して予約する</a>
 <a href="tel:0000000000" class="sub">電話で予約する</a>
 </div>
 </div>
