@@ -8,13 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1E2430;--sub:#545B68;--bg:#FBFAF7;--paper:#FFFFFF;--line:#E3DFD6;--acc:#D2551E;--acc-d:#A8411A;--navy:#243B55}
+:root{--ink:#1C2733;--sub:#4E5B68;--bg:#FFFFFF;--paper:#F3F7FA;--line:#DCE4EB;--acc:#1F6FB2;--acc-d:#175A92;--navy:#123A5E}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'BIZ UDPGothic',sans-serif;font-size:16px;line-height:1.9}
 a{color:var(--navy)}
 .w{max-width:1040px;margin:0 auto;padding:0 20px}
-.photo{background:#DAD5CB center/cover no-repeat}
+.photo{background:#D9E2EA center/cover no-repeat}
 
 header{background:var(--paper);border-bottom:1px solid var(--line)}
 header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:12px;padding-bottom:12px}
@@ -27,7 +27,7 @@ header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-b
 
 .hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
 .hero h1{margin:0 0 20px;font-size:clamp(26px,3.6vw,38px);line-height:1.5}
-.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,#F6D9C8 62%)}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,#D6E8F5 62%)}
 .hero p{margin:0 0 28px;color:var(--sub)}
 .hero .photo{aspect-ratio:4/3;border-radius:8px;background-image:url(images/seitai-hero.jpg)}
 .facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 28px;padding:0;list-style:none;font-size:14px}
@@ -50,9 +50,9 @@ h2{margin:0 0 32px;font-size:clamp(22px,2.6vw,28px);line-height:1.5}
 .steps h3{margin:0 0 4px;font-size:18px}
 .steps p{margin:0;color:var(--sub)}
 
-table{width:100%;border-collapse:collapse;background:var(--paper)}
+table{width:100%;border-collapse:collapse;background:#fff}
 th,td{padding:16px;border:1px solid var(--line);text-align:left}
-th{background:#F3F0EA;font-weight:700;width:40%}
+th{background:#E8EFF5;font-weight:700;width:40%}
 td.price{font-weight:700;font-size:18px}
 .note{font-size:14px;color:var(--sub);margin-top:12px}
 
@@ -62,7 +62,7 @@ td.price{font-weight:700;font-size:18px}
 .owner .name{font-weight:700}
 @media(max-width:640px){.owner{grid-template-columns:1fr}}
 
-details{background:var(--paper);border:1px solid var(--line);border-radius:6px;margin-bottom:12px}
+details{background:#fff;border:1px solid var(--line);border-radius:6px;margin-bottom:12px}
 summary{cursor:pointer;padding:16px 20px;font-weight:700;list-style:none}
 summary::before{content:"Q. ";color:var(--acc)}
 details p{margin:0;padding:0 20px 16px;color:var(--sub)}
@@ -70,7 +70,7 @@ details p{margin:0;padding:0 20px 16px;color:var(--sub)}
 .access{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
 .access dl{margin:0;display:grid;grid-template-columns:6em 1fr;gap:12px}
 .access dt{font-weight:700}.access dd{margin:0}
-.map{min-height:260px;border-radius:8px;background:#E6E2D9;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:14px}
+.map{min-height:260px;border-radius:8px;background:#E3EAF0;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:14px}
 @media(max-width:760px){.access{grid-template-columns:1fr}}
 
 .final{background:var(--navy);color:#fff;text-align:center}
@@ -115,14 +115,14 @@ footer{padding:32px 0 96px;font-size:13px;color:var(--sub)}
 
 <section class="alt">
 <div class="w">
-<h2>こんなことで来られる方が多いです</h2>
+<h2>よくあるご相談</h2>
 <ul class="check">
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>夕方になると肩から首がかたまる</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>長く座ると腰が重だるい</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>マッサージに行っても数日で戻る</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>産後、姿勢が変わった気がする</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>部活やランニングのあとに張りが残る</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D2551E" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>どこに相談すればいいか分からない</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F6FB2" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>夕方になると肩から首がかたまる</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F6FB2" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>長く座ると腰が重だるい</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F6FB2" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>マッサージに行っても数日で戻る</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F6FB2" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>産後、姿勢が変わった気がする</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F6FB2" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>部活やランニングのあとに張りが残る</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F6FB2" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>どこに相談すればいいか分からない</li>
 </ul>
 <p class="after">しびれや強い痛みがある場合は、まず医療機関の受診をおすすめしています。お電話でご相談ください。</p>
 </div>
